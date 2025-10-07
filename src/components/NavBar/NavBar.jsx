@@ -16,7 +16,6 @@ const Navbar = () => {
       <div className="flex justify-between items-center px-6 py-4">
         <div className="flex items-center space-x-2">
           <img src={logo} height={45} width={45} alt="logo" className="object-contain" />
-          <span className="text-xl font-semibold text-[#632EE3]">AppVerse</span>
         </div>
 
         <div className="hidden md:flex space-x-8">

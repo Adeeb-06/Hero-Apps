@@ -6,7 +6,7 @@ import { useLoaderData } from 'react-router'
 
 const HomePage = () => {
     const data = useLoaderData()
-    const filterdData = data[8]
+    const filterdData = data
   return (
     <div>
         <Hero/>
