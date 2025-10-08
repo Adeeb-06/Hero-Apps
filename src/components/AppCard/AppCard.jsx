@@ -1,6 +1,7 @@
 import React from "react";
 import c1 from "../../assets/demo-app (2).webp";
 import { Download, Star } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const AppCard = ({ app }) => {
   const formatNumber = (num) => {
@@ -11,6 +12,7 @@ const AppCard = ({ app }) => {
   };
 
   return (
+    <Link to={`/apps/${app.id}`}>
     <div className="h-[300p] w-[320px] bg-white rounded-[5px]">
       <div className="img h-[80%] p-2">
         <img
@@ -34,6 +36,7 @@ const AppCard = ({ app }) => {
         </div>
       </div>
     </div>
+    </Link>
   );
 };
 

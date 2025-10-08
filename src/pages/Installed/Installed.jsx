@@ -1,9 +1,14 @@
-import React from 'react'
+import React, { Suspense } from "react";
+import InstalledApps from "../../components/InstalledApps/InstalledApps";
 
 const Installed = () => {
   return (
-    <div>Installed</div>
-  )
-}
+    <div>
+      
+        <InstalledApps />
+      
+    </div>
+  );
+};
 
-export default Installed
+export default Installed;

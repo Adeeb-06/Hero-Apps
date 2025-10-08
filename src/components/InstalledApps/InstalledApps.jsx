@@ -1,9 +1,59 @@
-import React from 'react'
+import React, { Suspense, useEffect, useState } from "react";
+import InstalledAppsCard from "./InstalledAppsCard/InstalledAppsCard";
+import { AppContent } from "../../context/AppContext/AppContext";
 
 const InstalledApps = () => {
-  return (
-    <div>InstalledApps</div>
-  )
-}
+  const [installedApps, setInstalledApps] = useState([]);
+  const [selectedOption , setSelectedOption] = useState("");
 
-export default InstalledApps
+  useEffect(() => {
+    const apps = JSON.parse(localStorage.getItem("installedApps"));
+    setInstalledApps(apps);
+  }, []);
+
+
+  const handleSort = (e) => {
+    setSelectedOption(e.target.value);
+    if (e.target.value === "1") {
+      setInstalledApps(installedApps.sort((a, b) => a.size - b.size));
+    } else if (e.target.value === "2") {
+      setInstalledApps(installedApps.sort((a, b) => b.size - a.size));
+    }
+  };
+
+  return (
+    <div className="p-12  px-16">
+      <div className="headings text-center">
+        <h1 className="text-[38px] font-bold text-center">
+          Your Installed Apps
+        </h1>
+        <p className="text-[#627382] mt-3">
+          Explore All Trending Apps on the Market developed by us
+        </p>
+      </div>
+      <div className="det flex justify-between py-2 mt-10 ">
+        <div className="app-found">
+          <h2 className="text-xl font-semibold  ">
+            {installedApps.length} App Found
+          </h2>
+        </div>
+        <div className="search">
+          <select className="border px-3 " value={selectedOption} onChange={handleSort} name="sort" id="sort">
+            <option value="sort">Sort By Size</option>
+            <option value="1">Low to High </option>
+            <option value="2">High to Low</option>
+          </select>
+        </div>
+      </div>
+      <div className="cards">
+        
+          {installedApps.map((app) => (
+            <InstalledAppsCard key={app.id} setInstalledApps={setInstalledApps} app={app} />
+          ))}
+        
+      </div>
+    </div>
+  );
+};
+
+export default InstalledApps;

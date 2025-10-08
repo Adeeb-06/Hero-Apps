@@ -1,8 +1,9 @@
-import React from 'react'
-import AppCard from '../../AppCard/AppCard'
+import React from "react";
+import AppCard from "../../AppCard/AppCard";
+import { Link } from "react-router";
 
 const TrendingApps = ({ apps }) => {
-  console.log(apps)
+  console.log(apps);
 
   return (
     <div className="h-full mt-16">
@@ -21,9 +22,15 @@ const TrendingApps = ({ apps }) => {
             <AppCard app={app} key={index} />
           ))}
         </div>
+        <Link to="/apps">
+ 
+          <button className="flex items-center gap-2 bg-radial-[at_25%_25%] from-[#632EE3] to-[#9F62F2]   text-white px-4 py-2 rounded-lg transition-all">
+            Show All
+          </button>
+        </Link>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default TrendingApps
+export default TrendingApps;

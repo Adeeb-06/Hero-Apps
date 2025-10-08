@@ -1,0 +1,121 @@
+import React, { useContext, useEffect, useState } from "react";
+import { useLoaderData, useParams } from "react-router-dom";
+import c1 from "../../../assets/demo-app (4).webp";
+import down from "../../../assets/icon-downloads.png";
+import star from "../../../assets/icon-ratings.png";
+import rev from "../../../assets/icon-review.png";
+import RatingChart from "./RatingChart/RatingChart";
+import { AppContent } from "../../../context/AppContext/AppContext";
+const AppDetail = () => {
+  const { id } = useParams();
+  const { installedApps, setInstalledApps } = useContext(AppContent);
+  const [isInstalled, setIsInstalled] = useState(false);
+  const [appDetails, setAppDetails] = useState({});
+
+  const data = useLoaderData();
+
+  useEffect(() => {
+    const app = data.find((app) => app.id == id);
+    setAppDetails(app);
+    if (appDetails.id) {
+      const alreadyInstalled = installedApps.some(
+        (a) => a.id === appDetails.id
+      );
+      setIsInstalled(alreadyInstalled);
+    }
+  }, [data, appDetails , installedApps]);
+
+ 
+
+  const handleInstall = (data) => {
+    const allreadyInstalled = installedApps?.some(
+      (app) => app.id === appDetails.id
+    );
+    if (!allreadyInstalled) {
+      setInstalledApps((prev) => [...prev, data]);
+
+      setIsInstalled(true);
+    }
+  };
+  console.log(installedApps);
+
+  if (!appDetails) return <div>app not found</div>;
+
+  return (
+    <>
+      <div className="px-12">
+        <div className="top h-[full] py-5 w-full flex justify-start ">
+          <div className="img-container w-[30%]">
+            <img
+              src={c1}
+              alt="app"
+              className="w-full h-full object-cover rounded-2xl"
+            />
+          </div>
+          <div className="text w-[100%] pl-6 flex flex-col justify-between">
+            <div className="details   ">
+              <h1 className="titel text-[32px] font-bold  ">
+                SmPlan:ToDo List with Reminder
+              </h1>
+              <p className="desc text-[#627382] mt-1">
+                Developed By{" "}
+                <span className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
+                  {appDetails.companyName}
+                </span>{" "}
+              </p>
+            </div>
+            <hr className="mt-7 mb-7 border-gray-300 w-full" />
+
+            <div className="stats flex gap-16 ">
+              <div className="card">
+                <div className="icon flex  gap- flex-col">
+                  <img height={30} width={35} src={down} alt="downloads" />
+                  <h3 className="text-[14px] pt-1 text-[#627382] ">
+                    Downloads
+                  </h3>
+                  <h1 className=" text-[30px] font-bold ">9M</h1>
+                </div>
+              </div>
+              <div className="card">
+                <div className="icon flex  gap- flex-col">
+                  <img height={30} width={35} src={star} alt="downloads" />
+                  <h3 className="text-[14px] pt-1 text-[#627382] ">
+                    Average Rating
+                  </h3>
+                  <h1 className=" text-[30px] font-bold ">4.8</h1>
+                </div>
+              </div>
+              <div className="card">
+                <div className="icon flex  gap- flex-col">
+                  <img height={30} width={35} src={rev} alt="downloads" />
+                  <h3 className="text-[14px] pt-1 text-[#627382] ">
+                    Total Reviews
+                  </h3>
+                  <h1 className=" text-[30px] font-bold ">50k</h1>
+                </div>
+              </div>
+            </div>
+            <button
+              onClick={() => handleInstall(appDetails)}
+              disabled={isInstalled}
+              className={`btn w-[25%] px-5 mt-7 text-xl bg-[#00D390] text-white  ${
+                isInstalled ? "bg-gray-400" : ""
+              }`}
+            >
+              {isInstalled ? "Installed" : `Install Now (${appDetails.size} mb)`}
+            </button>
+          </div>
+        </div>
+        <hr className="mt-7 mb-7 border-gray-400 w-full" />
+        <div className="rating">{/* <RatingChart/> */}</div>
+        <hr className="mt-7 mb-7 border-gray-400 w-full" />
+        <div className="desc">
+          <h1 className="titel text-[22px] font-bold  ">Description</h1>
+          <p className="text-[#627382] mt-1">{appDetails.description}</p>
+        </div>
+      </div>
+    </>
+  );
+};
+
+export default AppDetail;

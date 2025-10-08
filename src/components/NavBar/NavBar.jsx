@@ -31,7 +31,7 @@ const Navbar = () => {
         </div>
 
         <div className="hidden md:flex">
-          <button className="flex items-center gap-2 bg-[#632EE3] text-white px-4 py-2 rounded-lg hover:bg-[#9F62F2] transition-all">
+          <button className="flex items-center gap-2 bg-radial-[at_25%_25%] from-[#632EE3] to-[#9F62F2]   text-white px-4 py-2 rounded-lg transition-all">
             <img height={20} width={20} src={github} alt="github" />
             Contribute
           </button>
@@ -71,7 +71,7 @@ const Navbar = () => {
           </NavLink>
           <button
             onClick={() => setIsOpen(false)}
-            className="flex items-center gap-2 bg-[#632EE3] text-white px-4 py-2 rounded-lg hover:bg-[#9F62F2] transition-all"
+            className="flex items-center gap-2 bg-radial-[at_25%_25%] from-[#632EE3] to-[#9F62F2]   text-white px-4 py-2 rounded-lg transition-all"
           >
             <img height={20} width={20} src={github} alt="github" />
             Contribute

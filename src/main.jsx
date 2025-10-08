@@ -4,9 +4,12 @@ import './index.css'
 import App from './App.jsx'
 import { router } from './Routes/Route.jsx'
 import { RouterProvider } from 'react-router/dom'
+import { AppContent, AppProvider } from './context/AppContext/AppContext.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+    <AppProvider>
     <RouterProvider router={router} />
+    </AppProvider>
   </StrictMode>,
 )
