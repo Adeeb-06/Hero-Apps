@@ -1,3 +1,4 @@
+
 import { createBrowserRouter } from "react-router-dom";
 import Root from "../pages/Root/Root";
 import Home from "../pages/Home/Home";
@@ -6,21 +7,15 @@ import Installed from "../pages/Installed/Installed";
 import Error from "../pages/Error/Error";
 import AppDetail from "../components/AllApplication/AppDetail/AppDetail";
 
-export async function loader() {
-  const res = await fetch("/apps_data.json");
-  if (!res.ok) throw new Error("Failed to load data");
-  return res.json();
-}
-
 export const router = createBrowserRouter([
   {
     path: "/",
-    Component: Root,
-
+    element: <Root />,
+    errorElement: <Error />,
     children: [
       {
         index: true,
-        Component: Home,
+        element: <Home />,
         loader: async () => {
           const res = await fetch("/apps_data.json");
           if (!res.ok) throw new Error("Failed to load data");
@@ -29,8 +24,8 @@ export const router = createBrowserRouter([
       },
       {
         path: "apps",
-        Component: Apps,
-         loader: async () => {
+        element: <Apps />,
+        loader: async () => {
           const res = await fetch("/apps_data.json");
           if (!res.ok) throw new Error("Failed to load data");
           return res.json();
@@ -38,8 +33,8 @@ export const router = createBrowserRouter([
       },
       {
         path: "apps/:id",
-        Component: AppDetail,
-         loader: async () => {
+        element: <AppDetail />,
+        loader: async () => {
           const res = await fetch("/apps_data.json");
           if (!res.ok) throw new Error("Failed to load data");
           return res.json();
@@ -47,12 +42,14 @@ export const router = createBrowserRouter([
       },
       {
         path: "installed-apps",
-        Component: Installed,
+        element: <Installed />,
+        loader: async () => {
+          const res = await fetch("/apps_data.json");
+          if (!res.ok) throw new Error("Failed to load data");
+          return res.json();
+        },
+        
       },
     ],
-  },
-  {
-    path: "*",
-    element: <Error />,
   },
 ]);

@@ -1,4 +1,4 @@
-import React, { Suspense } from "react";
+import React from "react";
 import InstalledApps from "../../components/InstalledApps/InstalledApps";
 
 const Installed = () => {

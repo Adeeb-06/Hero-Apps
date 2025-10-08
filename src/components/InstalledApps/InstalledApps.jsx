@@ -1,4 +1,4 @@
-import React, { Suspense, useEffect, useState } from "react";
+import React, {  useEffect, useState } from "react";
 import InstalledAppsCard from "./InstalledAppsCard/InstalledAppsCard";
 import { AppContent } from "../../context/AppContext/AppContext";
 

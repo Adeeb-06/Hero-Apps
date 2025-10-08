@@ -9,10 +9,8 @@ const Root = () => {
     <div>
       <ToastContainer />
         <NavBar/>
-        
         {navigation.state === "loading" && (
             <div className="global-spinner">
-             
               Loading...
             </div>
           )}

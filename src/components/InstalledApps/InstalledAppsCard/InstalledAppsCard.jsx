@@ -1,5 +1,4 @@
 import React from "react";
-import c1 from "../../../assets/demo-app (4).webp";
 import { Download, Star } from "lucide-react";
 import { AppContent } from "../../../context/AppContext/AppContext";
 import { toast } from "react-toastify";
@@ -28,9 +27,9 @@ const InstalledAppsCard = ({app ,setInstalledApps}) => {
   return (
     <div className="w-full flex  bg-white rounded-[5px] p-4 h-[8vw] ">
       <div className="imgcontainer w-[9%] h-full">
-        <img src={c1} alt="" className="w h-full object-contain rounded-2xl" />
+        <img src={app.image} alt="" className="w h-full object-contain rounded-2xl" />
       </div>
-      <div className="wrapper w-[90%] flex items-center justify-between gap-5 ">
+    <div className="wrapper w-[90%] flex items-center justify-between gap-5 ">
         <div className="infos">
           <div className="text">
             <h1 className="titel text-[22px] font-semibold  ">
