@@ -45,7 +45,7 @@ const InstalledApps = () => {
           </select>
         </div>
       </div>
-      <div className="cards">
+      <div className="cards flex flex-col gap-5">
         
           {installedApps.map((app) => (
             <InstalledAppsCard key={app.id} setInstalledApps={setInstalledApps} app={app} />

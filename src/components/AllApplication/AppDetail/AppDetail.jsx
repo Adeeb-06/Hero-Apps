@@ -1,11 +1,11 @@
 import React, { useContext, useEffect, useState } from "react";
 import { useLoaderData, useParams } from "react-router-dom";
-import c1 from "../../../assets/demo-app (4).webp";
 import down from "../../../assets/icon-downloads.png";
 import star from "../../../assets/icon-ratings.png";
 import rev from "../../../assets/icon-review.png";
 import RatingChart from "./RatingChart/RatingChart";
 import { AppContent } from "../../../context/AppContext/AppContext";
+import { toast } from "react-toastify";
 const AppDetail = () => {
   const { id } = useParams();
   const { installedApps, setInstalledApps } = useContext(AppContent);
@@ -25,6 +25,15 @@ const AppDetail = () => {
     }
   }, [data, appDetails , installedApps]);
 
+  function formatNumber(num) {
+  if (num >= 1_000_000) {
+    return (num / 1_000_000).toFixed(1).replace(/\.0$/, "") + "M";
+  } else if (num >= 1_000) {
+    return (num / 1_000).toFixed(1).replace(/\.0$/, "") + "K";
+  } else {
+    return num
+  }
+}
  
 
   const handleInstall = (data) => {
@@ -33,7 +42,7 @@ const AppDetail = () => {
     );
     if (!allreadyInstalled) {
       setInstalledApps((prev) => [...prev, data]);
-
+      toast.success(`${data.title} installed!`)
       setIsInstalled(true);
     }
   };
@@ -47,7 +56,7 @@ const AppDetail = () => {
         <div className="top h-[full] py-5 w-full flex justify-start ">
           <div className="img-container w-[30%]">
             <img
-              src={c1}
+              src={appDetails.image}
               alt="app"
               className="w-full h-full object-cover rounded-2xl"
             />
@@ -55,7 +64,7 @@ const AppDetail = () => {
           <div className="text w-[100%] pl-6 flex flex-col justify-between">
             <div className="details   ">
               <h1 className="titel text-[32px] font-bold  ">
-                SmPlan:ToDo List with Reminder
+                {appDetails.title}
               </h1>
               <p className="desc text-[#627382] mt-1">
                 Developed By{" "}
@@ -73,7 +82,7 @@ const AppDetail = () => {
                   <h3 className="text-[14px] pt-1 text-[#627382] ">
                     Downloads
                   </h3>
-                  <h1 className=" text-[30px] font-bold ">9M</h1>
+                  <h1 className=" text-[30px] font-bold ">{formatNumber(appDetails.downloads)}</h1>
                 </div>
               </div>
               <div className="card">
@@ -91,7 +100,7 @@ const AppDetail = () => {
                   <h3 className="text-[14px] pt-1 text-[#627382] ">
                     Total Reviews
                   </h3>
-                  <h1 className=" text-[30px] font-bold ">50k</h1>
+                  <h1 className=" text-[30px] font-bold ">{formatNumber(appDetails.reviews)}</h1>
                 </div>
               </div>
             </div>

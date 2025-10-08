@@ -1,10 +1,30 @@
-import React from "react";
-import AppCard from "../AppCard/AppCard";
+import React, { lazy, Suspense, useState, useEffect } from "react";
 
-const AllApplication = ({apps}) => {
+const AppCard = lazy(() => import("../AppCard/AppCard"));
+
+const AllApplication = ({ apps }) => {
+  const [searchTerm, setSearchTerm] = useState("");
+  const [filteredData, setFilteredData] = useState(apps);
+  const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    setLoading(true);
+
+    const timeout = setTimeout(() => {
+      const filtered =
+        apps.filter((app) =>
+          app?.title?.toLowerCase().includes(searchTerm.toLowerCase())
+        ) || [];
+      setFilteredData(filtered);
+      setLoading(false);
+    }, 100); 
+
+    return () => clearTimeout(timeout);
+  }, [searchTerm, apps]);
+
   return (
     <div className="h-full mt-16">
-      <div className="wrapper ">
+      <div className="wrapper">
         <div className="headings text-center">
           <h1 className="text-[42px] font-bold text-center">
             Our All Applications
@@ -13,9 +33,10 @@ const AllApplication = ({apps}) => {
             Explore All Apps on the Market developed by us. We code for Millions
           </p>
         </div>
-        <div className="det flex justify-between px-16 py-2 mt-10 ">
+
+        <div className="det flex justify-between px-16 py-2 mt-10">
           <div className="app-found">
-            <h2 className="text-xl font-semibold  ">(132) Apps Found</h2>
+            <h2 className="text-xl font-semibold">({filteredData.length}) Apps Found</h2>
           </div>
           <div className="search">
             <label className="input">
@@ -35,17 +56,30 @@ const AllApplication = ({apps}) => {
                   <path d="m21 21-4.3-4.3"></path>
                 </g>
               </svg>
-              <input type="search" required placeholder="Search Apps" />
+              <input
+                value={searchTerm}
+                onChange={(e) => setSearchTerm(e.target.value)}
+                type="search"
+                required
+                placeholder="Search Apps"
+              />
             </label>
           </div>
         </div>
 
-        <div className="cards px-16 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt">
-
-          {apps.map((app, index) => (
-            <AppCard app={app} key={index} />
-          ))}
-        </div>
+        {loading ? (
+          <div className="flex justify-center mx-auto items-center h-64">
+            <div className="w-10 h-10 border-4 border-blue-500 border-t-transparent rounded-full animate-spin"></div>
+          </div>
+        ) : (
+         
+            <div className="cards px-16 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt">
+              {filteredData.map((app, index) => (
+                <AppCard app={app} key={index} />
+              ))}
+            </div>
+          
+        )}
       </div>
     </div>
   );

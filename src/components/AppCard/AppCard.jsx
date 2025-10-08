@@ -16,9 +16,9 @@ const AppCard = ({ app }) => {
     <div className="h-[300p] w-[320px] bg-white rounded-[5px]">
       <div className="img h-[80%] p-2">
         <img
-          src={c1}
+          src={app.image}
           alt="app"
-          className="object-cover rounded-2xl w-full h-full"
+          className="object-contain rounded-2xl w-full h-full"
         />
       </div>
       <div className="texts pl-4 ">

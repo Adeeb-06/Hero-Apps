@@ -1,827 +1,304 @@
+
+
 [
   {
+    "image": "https://img.icons8.com/?size=100&id=F6H2fsqXKBwH&format=png&color=000000",
+    "title": "Notion",
+    "companyName": "Notion Labs, Inc.",
     "id": 1,
-    "image": "https://images.unsplash.com/photo-16031",
-    "title": "AppTitle1",
-    "companyName": "Company1 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 51,
-    "reviews": 2100,
-    "ratingAvg": 4.1,
-    "downloads": 100000,
+    "description": "Notion is your all-in-one workspace to write, plan, and organize everything.\nTake notes, manage projects, and collaborate seamlessly with your team.\nCreate beautiful pages with drag-and-drop simplicity and markdown support.\nOrganize work using databases, calendars, and kanban boards.\nSync your content across all devices automatically in real-time.\nIntegrate with Google Drive, Slack, and other productivity tools.\nCustomize your workspace with templates for teams or individuals.\nCollaborate instantly with comments, mentions, and notifications.\nUse offline mode to stay productive even without an internet connection.\nNotion adapts to your workflow, whether personal or professional.",
+    "size": 85,
+    "reviews": 3200000,
+    "ratingAvg": 4.8,
+    "downloads": 100000000,
     "ratings": [
-      {
-        "name": "1 star",
-        "count": 105
-      },
-      {
-        "name": "2 star",
-        "count": 205
-      },
-      {
-        "name": "3 star",
-        "count": 305
-      },
-      {
-        "name": "4 star",
-        "count": 405
-      },
-      {
-        "name": "5 star",
-        "count": 505
-      }
+      { "name": "1 star", "count": 40000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 60000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 2900000 }
     ]
   },
   {
+    "image": "https://img.icons8.com/?size=100&id=dk3ajz9a6J01&format=png&color=000000",
+    "title": "Trello",
+    "companyName": "Atlassian",
     "id": 2,
-    "image": "https://images.unsplash.com/photo-16032",
-    "title": "AppTitle2",
-    "companyName": "Company2 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 52,
-    "reviews": 2200,
-    "ratingAvg": 4.2,
-    "downloads": 200000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 110
-      },
-      {
-        "name": "2 star",
-        "count": 210
-      },
-      {
-        "name": "3 star",
-        "count": 310
-      },
-      {
-        "name": "4 star",
-        "count": 410
-      },
-      {
-        "name": "5 star",
-        "count": 510
-      }
-    ]
-  },
-  {
-    "id": 3,
-    "image": "https://images.unsplash.com/photo-16033",
-    "title": "AppTitle3",
-    "companyName": "Company3 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 53,
-    "reviews": 2300,
-    "ratingAvg": 4.3,
-    "downloads": 300000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 115
-      },
-      {
-        "name": "2 star",
-        "count": 215
-      },
-      {
-        "name": "3 star",
-        "count": 315
-      },
-      {
-        "name": "4 star",
-        "count": 415
-      },
-      {
-        "name": "5 star",
-        "count": 515
-      }
-    ]
-  },
-  {
-    "id": 4,
-    "image": "https://images.unsplash.com/photo-16034",
-    "title": "AppTitle4",
-    "companyName": "Company4 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 54,
-    "reviews": 2400,
-    "ratingAvg": 4.4,
-    "downloads": 400000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 120
-      },
-      {
-        "name": "2 star",
-        "count": 220
-      },
-      {
-        "name": "3 star",
-        "count": 320
-      },
-      {
-        "name": "4 star",
-        "count": 420
-      },
-      {
-        "name": "5 star",
-        "count": 520
-      }
-    ]
-  },
-  {
-    "id": 5,
-    "image": "https://images.unsplash.com/photo-16035",
-    "title": "AppTitle5",
-    "companyName": "Company5 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 55,
-    "reviews": 2500,
-    "ratingAvg": 4.0,
-    "downloads": 500000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 125
-      },
-      {
-        "name": "2 star",
-        "count": 225
-      },
-      {
-        "name": "3 star",
-        "count": 325
-      },
-      {
-        "name": "4 star",
-        "count": 425
-      },
-      {
-        "name": "5 star",
-        "count": 525
-      }
-    ]
-  },
-  {
-    "id": 6,
-    "image": "https://images.unsplash.com/photo-16036",
-    "title": "AppTitle6",
-    "companyName": "Company6 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 56,
-    "reviews": 2600,
-    "ratingAvg": 4.1,
-    "downloads": 600000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 130
-      },
-      {
-        "name": "2 star",
-        "count": 230
-      },
-      {
-        "name": "3 star",
-        "count": 330
-      },
-      {
-        "name": "4 star",
-        "count": 430
-      },
-      {
-        "name": "5 star",
-        "count": 530
-      }
-    ]
-  },
-  {
-    "id": 7,
-    "image": "https://images.unsplash.com/photo-16037",
-    "title": "AppTitle7",
-    "companyName": "Company7 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 57,
-    "reviews": 2700,
-    "ratingAvg": 4.2,
-    "downloads": 700000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 135
-      },
-      {
-        "name": "2 star",
-        "count": 235
-      },
-      {
-        "name": "3 star",
-        "count": 335
-      },
-      {
-        "name": "4 star",
-        "count": 435
-      },
-      {
-        "name": "5 star",
-        "count": 535
-      }
-    ]
-  },
-  {
-    "id": 8,
-    "image": "https://images.unsplash.com/photo-16038",
-    "title": "AppTitle8",
-    "companyName": "Company8 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 58,
-    "reviews": 2800,
-    "ratingAvg": 4.3,
-    "downloads": 800000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 140
-      },
-      {
-        "name": "2 star",
-        "count": 240
-      },
-      {
-        "name": "3 star",
-        "count": 340
-      },
-      {
-        "name": "4 star",
-        "count": 440
-      },
-      {
-        "name": "5 star",
-        "count": 540
-      }
-    ]
-  },
-  {
-    "id": 9,
-    "image": "https://images.unsplash.com/photo-16039",
-    "title": "AppTitle9",
-    "companyName": "Company9 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 59,
-    "reviews": 2900,
-    "ratingAvg": 4.4,
-    "downloads": 900000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 145
-      },
-      {
-        "name": "2 star",
-        "count": 245
-      },
-      {
-        "name": "3 star",
-        "count": 345
-      },
-      {
-        "name": "4 star",
-        "count": 445
-      },
-      {
-        "name": "5 star",
-        "count": 545
-      }
-    ]
-  },
-  {
-    "id": 10,
-    "image": "https://images.unsplash.com/photo-160310",
-    "title": "AppTitle10",
-    "companyName": "Company10 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
+    "description": "Trello helps you manage tasks visually using intuitive boards and cards.\nOrganize your projects in lists like To-Do, Doing, and Done.\nAdd due dates, checklists, and attachments for perfect task management.\nCollaborate with team members through comments and mentions.\nAutomate workflows using Butler to save repetitive work.\nUse Power-Ups to integrate with Slack, Google Drive, and Jira.\nSwitch between views like calendar, timeline, or board easily.\nStay on top of deadlines with email and mobile notifications.\nWork offline and sync automatically when you reconnect.\nTrello is your flexible tool for personal or professional productivity.",
     "size": 60,
-    "reviews": 3000,
-    "ratingAvg": 4.0,
-    "downloads": 1000000,
+    "reviews": 2600000,
+    "ratingAvg": 4.6,
+    "downloads": 50000000,
     "ratings": [
-      {
-        "name": "1 star",
-        "count": 150
-      },
-      {
-        "name": "2 star",
-        "count": 250
-      },
-      {
-        "name": "3 star",
-        "count": 350
-      },
-      {
-        "name": "4 star",
-        "count": 450
-      },
-      {
-        "name": "5 star",
-        "count": 550
-      }
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 180000 },
+      { "name": "5 star", "count": 2300000 }
     ]
   },
   {
-    "id": 11,
-    "image": "https://images.unsplash.com/photo-160311",
-    "title": "AppTitle11",
-    "companyName": "Company11 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 61,
-    "reviews": 3100,
-    "ratingAvg": 4.1,
-    "downloads": 1100000,
+    "image": "https://img.icons8.com/?size=100&id=Xm1BwlEApHW6&format=png&color=000000",
+    "title": "Google Calendar",
+    "companyName": "Google LLC",
+    "id": 3,
+    "description": "Google Calendar makes it simple to plan your day, week, or month.\nCreate events with reminders that sync across all devices.\nInvite colleagues or friends and see their availability instantly.\nAdd meeting links directly through Google Meet integration.\nUse color codes to distinguish between personal and professional events.\nGet smart scheduling suggestions for your busy workdays.\nAccess your schedule offline and get notified before every event.\nView events in daily, weekly, or agenda mode.\nIntegrate seamlessly with Gmail and Google Workspace.\nStay punctual and organized with one of the best scheduling apps.",
+    "size": 45,
+    "reviews": 6000000,
+    "ratingAvg": 4.5,
+    "downloads": 5000000000,
     "ratings": [
-      {
-        "name": "1 star",
-        "count": 155
-      },
-      {
-        "name": "2 star",
-        "count": 255
-      },
-      {
-        "name": "3 star",
-        "count": 355
-      },
-      {
-        "name": "4 star",
-        "count": 455
-      },
-      {
-        "name": "5 star",
-        "count": 555
-      }
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 80000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 700000 },
+      { "name": "5 star", "count": 5000000 }
     ]
   },
   {
-    "id": 12,
-    "image": "https://images.unsplash.com/photo-160312",
-    "title": "AppTitle12",
-    "companyName": "Company12 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 62,
-    "reviews": 3200,
-    "ratingAvg": 4.2,
-    "downloads": 1200000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 160
-      },
-      {
-        "name": "2 star",
-        "count": 260
-      },
-      {
-        "name": "3 star",
-        "count": 360
-      },
-      {
-        "name": "4 star",
-        "count": 460
-      },
-      {
-        "name": "5 star",
-        "count": 560
-      }
-    ]
-  },
-  {
-    "id": 13,
-    "image": "https://images.unsplash.com/photo-160313",
-    "title": "AppTitle13",
-    "companyName": "Company13 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 63,
-    "reviews": 3300,
-    "ratingAvg": 4.3,
-    "downloads": 1300000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 165
-      },
-      {
-        "name": "2 star",
-        "count": 265
-      },
-      {
-        "name": "3 star",
-        "count": 365
-      },
-      {
-        "name": "4 star",
-        "count": 465
-      },
-      {
-        "name": "5 star",
-        "count": 565
-      }
-    ]
-  },
-  {
-    "id": 14,
-    "image": "https://images.unsplash.com/photo-160314",
-    "title": "AppTitle14",
-    "companyName": "Company14 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 64,
-    "reviews": 3400,
+    "image": "https://img.icons8.com/?size=100&id=19978&format=png&color=000000",
+    "title": "Slack",
+    "companyName": "Slack Technologies, LLC",
+    "id": 4,
+    "description": "Slack is the hub where work happens and teams communicate effectively.\nOrganize discussions by channels for projects or departments.\nShare files, images, and documents instantly with colleagues.\nSearch any message or file with lightning-fast results.\nIntegrate with Google Drive, Asana, Zoom, and hundreds of apps.\nCustomize notifications to stay focused on important work.\nUse Slack huddles for quick audio or video collaboration.\nKeep communication secure with enterprise-grade encryption.\nAccess your workspace from desktop or mobile seamlessly.\nWork smarter, not harder, with Slack's productivity ecosystem.",
+    "size": 90,
+    "reviews": 1200000,
     "ratingAvg": 4.4,
-    "downloads": 1400000,
+    "downloads": 100000000,
     "ratings": [
-      {
-        "name": "1 star",
-        "count": 170
-      },
-      {
-        "name": "2 star",
-        "count": 270
-      },
-      {
-        "name": "3 star",
-        "count": 370
-      },
-      {
-        "name": "4 star",
-        "count": 470
-      },
-      {
-        "name": "5 star",
-        "count": 570
-      }
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 150000 },
+      { "name": "5 star", "count": 1100000 }
     ]
   },
   {
+    "image": "https://img.icons8.com/?size=100&id=13653&format=png&color=000000",
+    "title": "Microsoft OneNote",
+    "companyName": "Microsoft Corporation",
+    "id": 5,
+    "description": "OneNote lets you capture thoughts, ideas, and tasks in digital notebooks.\nWrite or draw freely using text, stylus, or images.\nSync your notes across all devices automatically through OneDrive.\nCollaborate with others on shared notebooks in real time.\nOrganize your ideas with sections and tags for better productivity.\nAdd audio recordings or files directly to your pages.\nSearch handwritten or typed notes instantly.\nWork offline and sync when you reconnect to the internet.\nIntegrate with Outlook and Microsoft Teams seamlessly.\nTurn your scattered thoughts into organized digital notes.",
+    "size": 120,
+    "reviews": 3500000,
+    "ratingAvg": 4.7,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 70000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 3200000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=30655&format=png&color=000000",
+    "title": "Google Keep",
+    "companyName": "Google LLC",
+    "id": 6,
+    "description": "Google Keep helps you jot down notes, lists, and reminders quickly.\nCapture ideas through text, voice, or images instantly.\nAdd labels and colors to organize your thoughts better.\nShare notes with collaborators and edit them together.\nSync automatically across web, Android, and iOS devices.\nSet time or location-based reminders for key tasks.\nPin important notes to access them faster.\nUse widgets for quick access from your home screen.\nEverything is backed up securely to your Google account.\nStay light and productive with this minimal note-taking app.",
+    "size": 25,
+    "reviews": 2100000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 1800000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=xF9ZbyGPFTC2&format=png&color=000000",
+    "title": "Microsoft To Do",
+    "companyName": "Microsoft Corporation",
+    "id": 7,
+    "description": "Microsoft To Do helps you plan your day with smart task management.\nCreate task lists, sub-tasks, and reminders easily.\nAccess tasks from mobile, web, or desktop seamlessly.\nCollaborate with teammates by sharing lists.\nAdd notes, files, or due dates for better clarity.\nUse the 'My Day' feature to focus on key priorities.\nIntegrate directly with Outlook tasks for unified management.\nStay organized with beautiful themes and sorting options.\nReceive timely notifications before every due task.\nBoost personal productivity with this lightweight planner.",
+    "size": 35,
+    "reviews": 1800000,
+    "ratingAvg": 4.6,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 1500000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=jwjDn0eWCV1D&format=png&color=000000",
+    "title": "Evernote",
+    "companyName": "Evernote Corporation",
+    "id": 8,
+    "description": "Evernote is the ultimate note-taking and productivity app for everyone.\nSave ideas, documents, and web pages in one place.\nOrganize your notes with tags and searchable notebooks.\nScan receipts, business cards, and handwritten notes easily.\nSync everything automatically across devices.\nUse templates for meeting notes, checklists, and journaling.\nAccess offline notebooks for productivity anywhere.\nShare and collaborate with team members efficiently.\nSet reminders to never forget important deadlines.\nEvernote keeps your ideas structured and accessible anytime.",
+    "size": 80,
+    "reviews": 2500000,
+    "ratingAvg": 4.3,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 70000 },
+      { "name": "4 star", "count": 250000 },
+      { "name": "5 star", "count": 2100000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=U6ZCqAt265K0&format=png&color=000000",
+    "title": "Toggl Track",
+    "companyName": "Toggl OÜ",
+    "id": 9,
+    "description": "Toggl Track makes tracking your work hours fast and effortless.\nStart and stop timers with one tap on any device.\nView detailed time reports by project, client, or tag.\nSync automatically between mobile, web, and desktop.\nIntegrate with Asana, Trello, and more productivity apps.\nUse idle detection and reminders to stay accurate.\nBill clients easily based on tracked hours.\nTrack productivity trends with beautiful visual charts.\nExport detailed reports for payroll or invoicing.\nToggl helps freelancers and teams boost productivity through time awareness.",
+    "size": 40,
+    "reviews": 900000,
+    "ratingAvg": 4.6,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 775000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=UhbaUpd3wbyj&format=png&color=000000",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications, Inc.",
+    "id": 10,
+    "description": "Zoom enables video conferencing, chat, and webinars for global teams.\nJoin or host meetings with HD video and audio.\nShare your screen or collaborate using whiteboard tools.\nUse breakout rooms for focused group discussions.\nRecord and store meetings securely in the cloud.\nAccess your calls from any device, anywhere.\nIntegrate with Google Calendar, Slack, and Outlook.\nEnable virtual backgrounds and filters for a professional look.\nStay secure with encryption and admin controls.\nZoom remains a leading tool for communication and productivity worldwide.",
+    "size": 100,
+    "reviews": 12000000,
+    "ratingAvg": 4.4,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "5 star", "count": 10500000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=P7UIlhbpWzZm&format=png&color=000000",
+    "title": "Gmail",
+    "companyName": "Google LLC",
     "id": 15,
-    "image": "https://images.unsplash.com/photo-160315",
-    "title": "AppTitle15",
-    "companyName": "Company15 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 65,
-    "reviews": 3500,
-    "ratingAvg": 4.0,
-    "downloads": 1500000,
+    "description": "Gmail is the secure, smart, and easy-to-use email app trusted globally.\nEnjoy a clean, organized inbox that sorts social and promotional emails for you.\nIt features robust spam filtering to keep your inbox clutter-free and secure.\nAccess all your emails seamlessly from your phone, tablet, or desktop.\nUse smart replies and nudges to help you respond to messages faster and stay on top of your communication.\nIntegrated Google Meet and Chat allow you to transition easily between email and collaboration.\nSearch functionality is powerful, helping you find any email instantly, even in large archives.\nGmail provides ample free storage and reliable service backed by Google's security.\nManage multiple email accounts (Gmail and non-Gmail) all in one unified app.\nThis is the ultimate professional and personal communication tool for modern life.",
+    "size": 25,
+    "reviews": 12000000,
+    "ratingAvg": 4.3,
+    "downloads": 5000000000,
+
     "ratings": [
-      {
-        "name": "1 star",
-        "count": 175
-      },
-      {
-        "name": "2 star",
-        "count": 275
-      },
-      {
-        "name": "3 star",
-        "count": 375
-      },
-      {
-        "name": "4 star",
-        "count": 475
-      },
-      {
-        "name": "5 star",
-        "count": 575
-      }
+      { "name": "1 star", "count": 1500000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 1700000 },
+      { "name": "4 star", "count": 3000000 },
+      { "name": "5 star", "count": 5000000 }
     ]
   },
   {
+    "image": "https://img.icons8.com/?size=100&id=68803&format=png&color=000000",
+    "title": "Microsoft Teams",
+    "companyName": "Microsoft Corporation",
     "id": 16,
-    "image": "https://images.unsplash.com/photo-160316",
-    "title": "AppTitle16",
-    "companyName": "Company16 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 66,
-    "reviews": 3600,
-    "ratingAvg": 4.1,
-    "downloads": 1600000,
+    "description": "Microsoft Teams is the ultimate hub for team collaboration and communication.\nConduct seamless video meetings, host large events, and connect with remote colleagues.\nChat one-on-one or in groups, keeping conversations organized and on-topic.\nShare files, edit documents together in real-time using integrated Office 365 apps.\nUse the calling feature to make professional VoIP calls directly from the app.\nCreate dedicated channels for different projects, departments, or topics.\nIntegrate hundreds of third-party apps and services into your workflow.\nIt offers enterprise-grade security and compliance features for all communications.\nTeams supports background effects and noise suppression for professional-looking meetings.\nStreamline your work process, connect your team, and increase productivity in one place.",
+    "size": 180,
+    "reviews": 950000,
+    "ratingAvg": 4.6,
+    "downloads": 100000000,
+
     "ratings": [
-      {
-        "name": "1 star",
-        "count": 180
-      },
-      {
-        "name": "2 star",
-        "count": 280
-      },
-      {
-        "name": "3 star",
-        "count": 380
-      },
-      {
-        "name": "4 star",
-        "count": 480
-      },
-      {
-        "name": "5 star",
-        "count": 580
-      }
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 70000 },
+      { "name": "4 star", "count": 250000 },
+      { "name": "5 star", "count": 550000 }
     ]
   },
+
+ 
+
   {
-    "id": 17,
-    "image": "https://images.unsplash.com/photo-160317",
-    "title": "AppTitle17",
-    "companyName": "Company17 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 67,
-    "reviews": 3700,
-    "ratingAvg": 4.2,
-    "downloads": 1700000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 185
-      },
-      {
-        "name": "2 star",
-        "count": 285
-      },
-      {
-        "name": "3 star",
-        "count": 385
-      },
-      {
-        "name": "4 star",
-        "count": 485
-      },
-      {
-        "name": "5 star",
-        "count": 585
-      }
-    ]
-  },
-  {
-    "id": 18,
-    "image": "https://images.unsplash.com/photo-160318",
-    "title": "AppTitle18",
-    "companyName": "Company18 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 68,
-    "reviews": 3800,
-    "ratingAvg": 4.3,
-    "downloads": 1800000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 190
-      },
-      {
-        "name": "2 star",
-        "count": 290
-      },
-      {
-        "name": "3 star",
-        "count": 390
-      },
-      {
-        "name": "4 star",
-        "count": 490
-      },
-      {
-        "name": "5 star",
-        "count": 590
-      }
-    ]
-  },
-  {
-    "id": 19,
-    "image": "https://images.unsplash.com/photo-160319",
-    "title": "AppTitle19",
-    "companyName": "Company19 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 69,
-    "reviews": 3900,
-    "ratingAvg": 4.4,
-    "downloads": 1900000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 195
-      },
-      {
-        "name": "2 star",
-        "count": 295
-      },
-      {
-        "name": "3 star",
-        "count": 395
-      },
-      {
-        "name": "4 star",
-        "count": 495
-      },
-      {
-        "name": "5 star",
-        "count": 595
-      }
-    ]
-  },
-  {
-    "id": 20,
-    "image": "https://images.unsplash.com/photo-160320",
-    "title": "AppTitle20",
-    "companyName": "Company20 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 70,
-    "reviews": 4000,
-    "ratingAvg": 4.0,
-    "downloads": 2000000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 200
-      },
-      {
-        "name": "2 star",
-        "count": 300
-      },
-      {
-        "name": "3 star",
-        "count": 400
-      },
-      {
-        "name": "4 star",
-        "count": 500
-      },
-      {
-        "name": "5 star",
-        "count": 600
-      }
-    ]
-  },
-  {
-    "id": 21,
-    "image": "https://images.unsplash.com/photo-160321",
-    "title": "AppTitle21",
-    "companyName": "Company21 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 71,
-    "reviews": 4100,
-    "ratingAvg": 4.1,
-    "downloads": 2100000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 205
-      },
-      {
-        "name": "2 star",
-        "count": 305
-      },
-      {
-        "name": "3 star",
-        "count": 405
-      },
-      {
-        "name": "4 star",
-        "count": 505
-      },
-      {
-        "name": "5 star",
-        "count": 605
-      }
-    ]
-  },
-  {
-    "id": 22,
-    "image": "https://images.unsplash.com/photo-160322",
-    "title": "AppTitle22",
-    "companyName": "Company22 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 72,
-    "reviews": 4200,
-    "ratingAvg": 4.2,
-    "downloads": 2200000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 210
-      },
-      {
-        "name": "2 star",
-        "count": 310
-      },
-      {
-        "name": "3 star",
-        "count": 410
-      },
-      {
-        "name": "4 star",
-        "count": 510
-      },
-      {
-        "name": "5 star",
-        "count": 610
-      }
-    ]
-  },
-  {
+    "image": "https://img.icons8.com/?size=100&id=ya4CrqO7PgnY&format=png&color=000000",
+    "title": "Google Drive",
+    "companyName": "Google LLC",
     "id": 23,
-    "image": "https://images.unsplash.com/photo-160323",
-    "title": "AppTitle23",
-    "companyName": "Company23 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 73,
-    "reviews": 4300,
-    "ratingAvg": 4.3,
-    "downloads": 2300000,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 215
-      },
-      {
-        "name": "2 star",
-        "count": 315
-      },
-      {
-        "name": "3 star",
-        "count": 415
-      },
-      {
-        "name": "4 star",
-        "count": 515
-      },
-      {
-        "name": "5 star",
-        "count": 615
-      }
-    ]
-  },
-  {
-    "id": 24,
-    "image": "https://images.unsplash.com/photo-160324",
-    "title": "AppTitle24",
-    "companyName": "Company24 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 74,
-    "reviews": 4400,
+    "description": "Google Drive is a secure cloud storage solution for all your files.\nStore photos, videos, documents, and backups safely in the cloud and access them from anywhere.\nStart with 15 GB of free storage to keep your most important files secure.\nCollaborate in real-time on documents, spreadsheets, and presentations using Docs, Sheets, and Slides.\nEasily share files and folders with anyone and set specific permissions for access.\nUse the powerful search feature to find any file quickly using keywords or content type.\nView over 100 different file types directly in the app without special software.\nDrive is the central hub for all your Google Workspace files and essential documents.\nIt features robust security protocols to protect your data from unauthorized access.\nKeep your data organized, backed up, and accessible across all your devices seamlessly.",
+    "size": 35,
+    "reviews": 8000000,
     "ratingAvg": 4.4,
-    "downloads": 2400000,
+    "downloads": 5000000000,
+
     "ratings": [
-      {
-        "name": "1 star",
-        "count": 220
-      },
-      {
-        "name": "2 star",
-        "count": 320
-      },
-      {
-        "name": "3 star",
-        "count": 420
-      },
-      {
-        "name": "4 star",
-        "count": 520
-      },
-      {
-        "name": "5 star",
-        "count": 620
-      }
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 3500000 }
     ]
   },
   {
-    "id": 25,
-    "image": "https://images.unsplash.com/photo-160325",
-    "title": "AppTitle25",
-    "companyName": "Company25 Technologies",
-    "description": "This is a professional and feature-rich application designed to enhance user experience across multiple domains. It offers a seamless interface that combines speed, security, and scalability. Users can easily navigate through its intelligent system architecture optimized for high performance. Every aspect of the app is built with precision to deliver value for both individual and enterprise users. With continuous updates, it ensures compatibility with the latest technologies and platforms. Its intuitive design minimizes learning curves and boosts productivity. The app includes advanced analytics tools that help in decision-making and tracking efficiency. Trusted by professionals worldwide, this application redefines modern digital workflows.",
-    "size": 75,
-    "reviews": 4500,
-    "ratingAvg": 4.0,
-    "downloads": 2500000,
+    "image": "https://img.icons8.com/?size=100&id=JRHBhyfXDoyZ&format=png&color=000000",
+    "title": "Todoist: To-Do List & Planner",
+    "companyName": "Doist Inc.",
+    "id": 24,
+    "description": "Todoist is a powerful and simple to-do list and task manager for all your needs.\nOrganize your life with projects, tasks, and subtasks to break down any goal.\nUse natural language input to quickly add tasks like 'Email boss tomorrow at 10am'.\nSet recurring due dates and reminders to ensure you never miss a deadline.\nPrioritize your tasks using color-coded priority levels to focus on what matters most.\nCollaborate with teammates on shared projects for seamless team productivity.\nIntegrate with over 60+ popular apps and tools to centralize your workflow.\nUse the 'Karma' feature to track your progress and stay motivated daily.\nView your tasks across multiple platforms, keeping everything in sync automatically.\nTodoist helps millions of people worldwide achieve peace of mind by organizing their life.",
+    "size": 40,
+    "reviews": 250000,
+    "ratingAvg": 4.7,
+    "downloads": 10000000,
+
     "ratings": [
-      {
-        "name": "1 star",
-        "count": 225
-      },
-      {
-        "name": "2 star",
-        "count": 325
-      },
-      {
-        "name": "3 star",
-        "count": 425
-      },
-      {
-        "name": "4 star",
-        "count": 525
-      },
-      {
-        "name": "5 star",
-        "count": 625
-      }
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 7000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 65000 },
+      { "name": "5 star", "count": 150000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/?size=100&id=gYRR6rys6REq&format=png&color=000000",
+    "title": "Confluence Cloud",
+    "companyName": "Atlassian",
+    "id": 25,
+    "description": "Confluence is your team workspace where knowledge and collaboration meet.\nCreate stunning documents, meeting notes, project plans, and product requirements.\nOrganize all your team's knowledge into spaces that are easy to navigate and search.\nCollaborate on pages in real-time, leaving comments and feedback inline easily.\nIntegrate seamlessly with Jira and Trello to connect your documentation with your work.\nUse over a thousand templates to start projects quickly and consistently.\nIt ensures that every team member has access to the most up-to-date information.\nConfluence helps teams move faster by centralizing information and reducing context switching.\nShare your pages securely with internal teams or external stakeholders easily.\nThis tool is essential for scaling teams that require an efficient knowledge base solution.",
+    "size": 90,
+    "reviews": 15000,
+    "ratingAvg": 4.1,
+    "downloads": 5000000,
+
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 4500 },
+      { "name": "5 star", "count": 7000 }
+    ]
+  },
+ 
+ 
+ 
+  {
+    "image": "https://img.icons8.com/?size=100&id=jJS472JMXlsE&format=png&color=000000",
+    "title": "Duolingo: Learn Languages",
+    "companyName": "Duolingo",
+    "id": 30,
+    "description": "Duolingo is the fun, free, and effective way to learn over 40 different languages.\nLearn through bite-sized lessons that feel like a game, not a chore, ensuring maximum engagement.\nPractice speaking, reading, listening, and writing skills to build fluency quickly.\nMaintain your motivation by keeping your streak alive and competing with friends.\nThe curriculum is scientifically designed to promote long-term language retention.\nLessons cover Spanish, French, German, Japanese, and many other popular languages.\nUse the app for all levels, from complete beginners to advanced learners looking to practice.\nIt offers a personalized learning experience that adapts to your unique learning style.\nIts playful interface and gamified structure make learning addictive and rewarding.\nStart your language journey today and unlock a new way to connect with the world.",
+    "size": 105,
+    "reviews": 16000000,
+    "ratingAvg": 4.7,
+    "downloads": 500000000,
+
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 3500000 },
+      { "name": "5 star", "count": 11000000 }
     ]
   }
 ]
