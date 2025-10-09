@@ -8,10 +8,10 @@ import Feature from "../Feature/Feature";
 const Hero = () => {
   return (
     <>
-    <div className="h-full max-w-7xl mx-auto pt-14  ">
+    <div className="h-f max-w-7xl mx-auto pt-14  ">
       <div className="top h-1/2  flex justify-center items-center flex-col ">
         <div className="texts  text-center ">
-          <div className="heading text-[72px] font-bold  leading-[1.2] ">
+          <div className="heading md:text-[72px] text-[40px] font-bold  leading-[1.2] ">
             <h1>We Build</h1>
             <h1>
               {" "}
@@ -21,7 +21,7 @@ const Hero = () => {
               Apps
             </h1>
           </div>
-          <div className="desc text-center max-w-[60%] mx-auto mt-5 ">
+          <div className="desc text-center p-5 w-full md:max-w-[60%] mx-auto md:mt-5 ">
             <p className="text-center font-light  text-[#627382] ">
               At HERO.IO, we craft innovative apps designed to make everyday
               life simpler, smarter, and more exciting.Our goal is to turn your
@@ -30,11 +30,11 @@ const Hero = () => {
           </div>
         </div>
         <div className="btns flex justify-center items-center mt-10 gap-5 ">
-          <button className="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg ">
+          <button className="btn btn-lg ">
             <img height={30} width={30} src={playstore} alt="playstore" />
             Google Play
           </button>
-          <button className="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg ">
+          <button className="btn btn-lg ">
             <img height={30} width={30} src={appstore} alt="playstore" />
             App Store
           </button>
@@ -45,7 +45,7 @@ const Hero = () => {
       </div>
       
     </div>
-    <Feature/>
+    {/* <Feature/> */}
     </>
   );
 };

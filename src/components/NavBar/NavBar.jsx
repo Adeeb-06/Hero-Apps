@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import logo from "../../assets/logo.png";
 import github from "../../assets/github.png";
 import { Menu, X } from "lucide-react"; 
@@ -15,7 +15,10 @@ const Navbar = () => {
     <nav className="bg-white shadow-md sticky top-0 z-50">
       <div className="flex justify-between items-center px-6 py-4">
         <div className="flex items-center space-x-2">
+          <Link to={"/"} >
+          
           <img src={logo} height={45} width={45} alt="logo" className="object-contain" />
+          </Link>
         </div>
 
         <div className="hidden md:flex space-x-8">

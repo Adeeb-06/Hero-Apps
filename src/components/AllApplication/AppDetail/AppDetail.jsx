@@ -48,12 +48,12 @@ const AppDetail = () => {
   };
   console.log(installedApps);
 
-  if (!appDetails) return <div>app not found</div>;
+
 
   return (
     <>
-      <div className="px-12">
-        <div className="top h-[full] py-5 w-full flex justify-start ">
+      <div className="md:px-12 px-4 ">
+        <div className="top h-[full] py-5 w-full flex flex-col lg:flex-row justify-start ">
           <div className="img-container w-[30%]">
             <img
               src={appDetails.image}
@@ -75,7 +75,7 @@ const AppDetail = () => {
             </div>
             <hr className="mt-7 mb-7 border-gray-300 w-full" />
 
-            <div className="stats flex gap-16 ">
+            <div className="stats flex gap-6 md:gap-16 ">
               <div className="card">
                 <div className="icon flex  gap- flex-col">
                   <img height={30} width={35} src={down} alt="downloads" />
@@ -107,7 +107,7 @@ const AppDetail = () => {
             <button
               onClick={() => handleInstall(appDetails)}
               disabled={isInstalled}
-              className={`btn w-[25%] px-5 mt-7 text-xl bg-[#00D390] text-white  ${
+              className={`btn md:w-[45%] lg:w-[25%] px-5 mt-7 text-xl bg-[#00D390] text-white  ${
                 isInstalled ? "bg-gray-400" : ""
               }`}
             >

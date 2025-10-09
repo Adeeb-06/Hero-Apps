@@ -25,11 +25,11 @@ const InstalledAppsCard = ({app ,setInstalledApps}) => {
       
     }
   return (
-    <div className="w-full flex  bg-white rounded-[5px] p-4 h-[8vw] ">
-      <div className="imgcontainer w-[9%] h-full">
+    <div className="w-full flex items-center  bg-white rounded-[5px] p-4 h-[100%] lg:h-[8vw] ">
+      <div className="imgcontainer w-[20%] lg:w-[9%] h-full">
         <img src={app.image} alt="" className="w h-full object-contain rounded-2xl" />
       </div>
-    <div className="wrapper w-[90%] flex items-center justify-between gap-5 ">
+    <div className="wrapper w-[70%] md:w-[100%] flex lg:flex-row md:pl-0 pl-5 flex-col items- justify-between gap-5 ">
         <div className="infos">
           <div className="text">
             <h1 className="titel text-[22px] font-semibold  ">
@@ -38,18 +38,18 @@ const InstalledAppsCard = ({app ,setInstalledApps}) => {
             </h1>
           </div>
           <div className="details flex gap-4">
-            <div className="w- h-6 flex items-center  gap-1 rounded-sm text-[20px] text-[#00D390]">
+            <div className="w- h-6 flex items-center  gap-1 rounded-sm  text-15px lg:text-[20px] text-[#00D390]">
               <Download size={20} />
               <span>{formatNumber(app.downloads)}</span>
             </div>
-            <div className="w- h-6 flex items-center  gap-1 rounded-sm text-[20px] text-[#FF8811]">
+            <div className="w- h-6 flex items-center  gap-1 rounded-sm  text-15px lg:text-[20px] text-[#FF8811]">
               <Star size={20} />
               <span>{app.ratingAvg}</span>
             </div>
-            <p className="text-[17px] font-light ">{app.size} MB</p>
+            <p className=" text-[12px] lg:text-[17px] font-light ">{app.size} MB</p>
           </div>
         </div>
-        <button onClick={()=> handleUninstall(app)} className="btn w-[10%] px-7  text-xl bg-[#00D390] text-white">
+        <button onClick={()=> handleUninstall(app)} className="btn lg:w-[10%] px-7  text-xl bg-[#00D390] text-white">
           Uninstall
         </button>
       </div>

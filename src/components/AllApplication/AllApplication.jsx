@@ -25,8 +25,8 @@ const AllApplication = ({ apps }) => {
   return (
     <div className="h-full mt-16">
       <div className="wrapper">
-        <div className="headings text-center">
-          <h1 className="text-[42px] font-bold text-center">
+        <div className="headings text-center md:p-0 p-3">
+          <h1 className="md:text-[42px] text-[30px]  font-bold text-center">
             Our All Applications
           </h1>
           <p className="text-[#627382] mt-3">
@@ -73,7 +73,7 @@ const AllApplication = ({ apps }) => {
           </div>
         ) : (
          
-            <div className="cards px-16 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt">
+            <div className="cards md:px-16 px-4 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt">
               {filteredData.map((app, index) => (
                 <AppCard app={app} key={index} />
               ))}

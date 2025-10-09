@@ -10,7 +10,7 @@ const HomePage = () => {
   return (
     <div>
         <Hero/>
-  
+  <Feature/>
         <TrendingApps apps={filterdData}/>
     </div>
   )

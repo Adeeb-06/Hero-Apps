@@ -6,6 +6,7 @@ import Apps from "../pages/Apps/Apps";
 import Installed from "../pages/Installed/Installed";
 import Error from "../pages/Error/Error";
 import AppDetail from "../components/AllApplication/AppDetail/AppDetail";
+import AppError from "../pages/AppError/AppError";
 
 export const router = createBrowserRouter([
   {
@@ -39,6 +40,7 @@ export const router = createBrowserRouter([
           if (!res.ok) throw new Error("Failed to load data");
           return res.json();
         },
+        errorElement: <AppError />,
       },
       {
         path: "installed-apps",

@@ -22,7 +22,7 @@ const InstalledApps = () => {
   };
 
   return (
-    <div className="p-12  px-16">
+    <div className="p-12 px-4  md:px-16">
       <div className="headings text-center">
         <h1 className="text-[38px] font-bold text-center">
           Your Installed Apps
