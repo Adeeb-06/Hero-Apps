@@ -15,9 +15,9 @@ const InstalledApps = () => {
   const handleSort = (e) => {
     setSelectedOption(e.target.value);
     if (e.target.value === "1") {
-      setInstalledApps(installedApps.sort((a, b) => a.size - b.size));
+      setInstalledApps(installedApps.sort((a, b) => a.downloads - b.downloads));
     } else if (e.target.value === "2") {
-      setInstalledApps(installedApps.sort((a, b) => b.size - a.size));
+      setInstalledApps(installedApps.sort((a, b) => b.downloads - a.downloads));
     }
   };
 
@@ -39,7 +39,7 @@ const InstalledApps = () => {
         </div>
         <div className="search">
           <select className="border px-3 " value={selectedOption} onChange={handleSort} name="sort" id="sort">
-            <option value="sort">Sort By Size</option>
+            <option value="sort">Sort By Download Count</option>
             <option value="1">Low to High </option>
             <option value="2">High to Low</option>
           </select>
