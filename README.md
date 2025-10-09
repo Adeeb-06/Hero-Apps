@@ -23,7 +23,7 @@
 To run **AppHub** locally:
 
 ```bash
-git clone https://github.com/your-username/apphub.git
+git clone https://github.com/Adeeb-06/Hero-Apps.git
 cd apphub
 npm install
 npm start
