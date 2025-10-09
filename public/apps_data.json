@@ -75,7 +75,7 @@
   },
   {
     "image": "https://img.icons8.com/?size=100&id=13653&format=png&color=000000",
-    "title": "Microsoft OneNote",
+    "title": "OneNote",
     "companyName": "Microsoft Corporation",
     "id": 5,
     "description": "OneNote lets you capture thoughts, ideas, and tasks in digital notebooks.\nWrite or draw freely using text, stylus, or images.\nSync your notes across all devices automatically through OneDrive.\nCollaborate with others on shared notebooks in real time.\nOrganize your ideas with sections and tags for better productivity.\nAdd audio recordings or files directly to your pages.\nSearch handwritten or typed notes instantly.\nWork offline and sync when you reconnect to the internet.\nIntegrate with Outlook and Microsoft Teams seamlessly.\nTurn your scattered thoughts into organized digital notes.",
@@ -100,7 +100,7 @@
     "size": 25,
     "reviews": 2100000,
     "ratingAvg": 4.5,
-    "downloads": 1000000000,
+    "downloads": 10000000,
     "ratings": [
       { "name": "1 star", "count": 30000 },
       { "name": "2 star", "count": 20000 },
@@ -118,7 +118,7 @@
     "size": 35,
     "reviews": 1800000,
     "ratingAvg": 4.6,
-    "downloads": 100000000,
+    "downloads": 100000,
     "ratings": [
       { "name": "1 star", "count": 20000 },
       { "name": "2 star", "count": 15000 },
@@ -136,7 +136,7 @@
     "size": 80,
     "reviews": 2500000,
     "ratingAvg": 4.3,
-    "downloads": 100000000,
+    "downloads": 1000000,
     "ratings": [
       { "name": "1 star", "count": 50000 },
       { "name": "2 star", "count": 30000 },
@@ -154,7 +154,7 @@
     "size": 40,
     "reviews": 900000,
     "ratingAvg": 4.6,
-    "downloads": 10000000,
+    "downloads": 100000,
     "ratings": [
       { "name": "1 star", "count": 10000 },
       { "name": "2 star", "count": 5000 },
@@ -172,7 +172,7 @@
     "size": 100,
     "reviews": 12000000,
     "ratingAvg": 4.4,
-    "downloads": 1000000000,
+    "downloads": 1000000,
     "ratings": [
       { "name": "1 star", "count": 200000 },
       { "name": "2 star", "count": 150000 },
@@ -190,7 +190,7 @@
     "size": 25,
     "reviews": 12000000,
     "ratingAvg": 4.3,
-    "downloads": 5000000000,
+    "downloads": 50000000,
 
     "ratings": [
       { "name": "1 star", "count": 1500000 },
@@ -209,7 +209,7 @@
     "size": 180,
     "reviews": 950000,
     "ratingAvg": 4.6,
-    "downloads": 100000000,
+    "downloads": 10000,
 
     "ratings": [
       { "name": "1 star", "count": 50000 },
@@ -228,7 +228,7 @@
     "size": 35,
     "reviews": 8000000,
     "ratingAvg": 4.4,
-    "downloads": 5000000000,
+    "downloads": 5000000,
 
     "ratings": [
       { "name": "1 star", "count": 800000 },
@@ -240,14 +240,14 @@
   },
   {
     "image": "https://img.icons8.com/?size=100&id=JRHBhyfXDoyZ&format=png&color=000000",
-    "title": "Todoist: To-Do List & Planner",
+    "title": "Todoist",
     "companyName": "Doist Inc.",
     "id": 24,
     "description": "Todoist is a powerful and simple to-do list and task manager for all your needs.\nOrganize your life with projects, tasks, and subtasks to break down any goal.\nUse natural language input to quickly add tasks like 'Email boss tomorrow at 10am'.\nSet recurring due dates and reminders to ensure you never miss a deadline.\nPrioritize your tasks using color-coded priority levels to focus on what matters most.\nCollaborate with teammates on shared projects for seamless team productivity.\nIntegrate with over 60+ popular apps and tools to centralize your workflow.\nUse the 'Karma' feature to track your progress and stay motivated daily.\nView your tasks across multiple platforms, keeping everything in sync automatically.\nTodoist helps millions of people worldwide achieve peace of mind by organizing their life.",
     "size": 40,
     "reviews": 250000,
     "ratingAvg": 4.7,
-    "downloads": 10000000,
+    "downloads": 100000,
 
     "ratings": [
       { "name": "1 star", "count": 8000 },
@@ -266,7 +266,7 @@
     "size": 90,
     "reviews": 15000,
     "ratingAvg": 4.1,
-    "downloads": 5000000,
+    "downloads": 50000,
 
     "ratings": [
       { "name": "1 star", "count": 1000 },
@@ -288,7 +288,7 @@
     "size": 105,
     "reviews": 16000000,
     "ratingAvg": 4.7,
-    "downloads": 500000000,
+    "downloads": 50000,
 
     "ratings": [
       { "name": "1 star", "count": 500000 },

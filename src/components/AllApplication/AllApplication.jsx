@@ -17,7 +17,7 @@ const AllApplication = ({ apps }) => {
         ) || [];
       setFilteredData(filtered);
       setLoading(false);
-    }, 100); 
+    }, 100);
 
     return () => clearTimeout(timeout);
   }, [searchTerm, apps]);
@@ -36,7 +36,9 @@ const AllApplication = ({ apps }) => {
 
         <div className="det flex justify-between px-16 py-2 mt-10">
           <div className="app-found">
-            <h2 className="text-xl font-semibold">({filteredData.length}) Apps Found</h2>
+            <h2 className="text-xl font-semibold">
+              ({filteredData.length}) Apps Found
+            </h2>
           </div>
           <div className="search">
             <label className="input">
@@ -72,13 +74,19 @@ const AllApplication = ({ apps }) => {
             <div className="w-10 h-10 border-4 border-blue-500 border-t-transparent rounded-full animate-spin"></div>
           </div>
         ) : (
-         
-            <div className="cards md:px-16 px-4 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt">
-              {filteredData.map((app, index) => (
+          <div className="cards md:px-16 px-4 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt">
+            {filteredData.length > 0 ? (
+              filteredData.map((app, index) => (
                 <AppCard app={app} key={index} />
-              ))}
-            </div>
-          
+              ))
+            ) : (
+              <div className="flex w-full justify-center mx-auto items-center h-64">
+                <h1 className="text-3xl md:text-4xl font-extrabold text-gray-800 mb-4 tracking-wider">
+                  APP NOT FOUND
+                </h1>
+              </div>
+            )}
+          </div>
         )}
       </div>
     </div>

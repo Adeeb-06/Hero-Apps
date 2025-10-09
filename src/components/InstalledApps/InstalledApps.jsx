@@ -46,10 +46,22 @@ const InstalledApps = () => {
         </div>
       </div>
       <div className="cards flex flex-col gap-5">
-        
-          {installedApps.map((app) => (
-            <InstalledAppsCard key={app.id} setInstalledApps={setInstalledApps} app={app} />
-          ))}
+        {installedApps.length > 0 ? (
+          installedApps.map((app) => (
+            <InstalledAppsCard
+              key={app.id}
+              setInstalledApps={setInstalledApps}
+              app={app}
+            />
+          ))
+        ) : (
+          <div className="flex w-full justify-center mx-auto items-center h-64">
+            <h1 className="text-3xl md:text-4xl font-extrabold text-gray-800 mb-4 tracking-wider">
+              NO INSTALLED APPS FOUND
+            </h1>
+          </div>
+        )}
+   
         
       </div>
     </div>

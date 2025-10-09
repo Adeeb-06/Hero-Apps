@@ -54,14 +54,14 @@ const AppDetail = () => {
     <>
       <div className="md:px-12 px-4 ">
         <div className="top h-[full] py-5 w-full flex flex-col lg:flex-row justify-start ">
-          <div className="img-container w-[30%]">
+          <div className="img-container pl- w-[30%]">
             <img
               src={appDetails.image}
               alt="app"
               className="w-full h-full object-cover rounded-2xl"
             />
           </div>
-          <div className="text w-[100%] pl-6 flex flex-col justify-between">
+          <div className="text w-[100%] md:pl-6 flex flex-col justify-between">
             <div className="details   ">
               <h1 className="titel text-[32px] font-bold  ">
                 {appDetails.title}
