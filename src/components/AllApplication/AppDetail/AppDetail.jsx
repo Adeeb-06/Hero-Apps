@@ -23,18 +23,17 @@ const AppDetail = () => {
       );
       setIsInstalled(alreadyInstalled);
     }
-  }, [data, appDetails , installedApps]);
+  }, [data, appDetails, installedApps]);
 
   function formatNumber(num) {
-  if (num >= 1_000_000) {
-    return (num / 1_000_000).toFixed(1).replace(/\.0$/, "") + "M";
-  } else if (num >= 1_000) {
-    return (num / 1_000).toFixed(1).replace(/\.0$/, "") + "K";
-  } else {
-    return num
+    if (num >= 1_000_000) {
+      return (num / 1_000_000).toFixed(1).replace(/\.0$/, "") + "M";
+    } else if (num >= 1_000) {
+      return (num / 1_000).toFixed(1).replace(/\.0$/, "") + "K";
+    } else {
+      return num;
+    }
   }
-}
- 
 
   const handleInstall = (data) => {
     const allreadyInstalled = installedApps?.some(
@@ -42,13 +41,13 @@ const AppDetail = () => {
     );
     if (!allreadyInstalled) {
       setInstalledApps((prev) => [...prev, data]);
-      toast.success(`${data.title} installed!`)
+      toast.success(`${data.title} installed!`);
       setIsInstalled(true);
     }
   };
   console.log(installedApps);
 
-
+  // if(!appDetails) return <div>Loading...</div>
 
   return (
     <>
@@ -82,7 +81,9 @@ const AppDetail = () => {
                   <h3 className="text-[14px] pt-1 text-[#627382] ">
                     Downloads
                   </h3>
-                  <h1 className=" text-[30px] font-bold ">{formatNumber(appDetails.downloads)}</h1>
+                  <h1 className=" text-[30px] font-bold ">
+                    {formatNumber(appDetails.downloads)}
+                  </h1>
                 </div>
               </div>
               <div className="card">
@@ -100,7 +101,9 @@ const AppDetail = () => {
                   <h3 className="text-[14px] pt-1 text-[#627382] ">
                     Total Reviews
                   </h3>
-                  <h1 className=" text-[30px] font-bold ">{formatNumber(appDetails.reviews)}</h1>
+                  <h1 className=" text-[30px] font-bold ">
+                    {formatNumber(appDetails.reviews)}
+                  </h1>
                 </div>
               </div>
             </div>
@@ -111,12 +114,19 @@ const AppDetail = () => {
                 isInstalled ? "bg-gray-400" : ""
               }`}
             >
-              {isInstalled ? "Installed" : `Install Now (${appDetails.size} mb)`}
+              {isInstalled
+                ? "Installed"
+                : `Install Now (${appDetails.size} mb)`}
             </button>
           </div>
         </div>
         <hr className="mt-7 mb-7 border-gray-400 w-full" />
-        <div className="rating">{/* <RatingChart/> */}</div>
+        {appDetails?.ratings && (
+          <div className="w-full ">
+            <h1 className=" text-[22px] font-bold">Ratings</h1>
+            <RatingChart data={appDetails.ratings} />
+          </div>
+        )}
         <hr className="mt-7 mb-7 border-gray-400 w-full" />
         <div className="desc">
           <h1 className="titel text-[22px] font-bold  ">Description</h1>

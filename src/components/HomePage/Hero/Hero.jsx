@@ -2,7 +2,8 @@ import React from "react";
 import playstore from '../../../assets/playstore.png'
 import appstore from '../../../assets/app-store.png'
 import hero from '../../../assets/hero.png'
-import Feature from "../Feature/Feature";
+
+import { Link } from "react-router-dom";
 
 
 const Hero = () => {
@@ -30,14 +31,19 @@ const Hero = () => {
           </div>
         </div>
         <div className="btns flex justify-center items-center mt-10 gap-5 ">
+        <Link to={"https://play.google.com/"}>
           <button className="btn btn-lg ">
             <img height={30} width={30} src={playstore} alt="playstore" />
             Google Play
           </button>
+        </Link>
+        <Link to={"https://apps.apple.com/"}>
+        
           <button className="btn btn-lg ">
             <img height={30} width={30} src={appstore} alt="playstore" />
             App Store
           </button>
+        </Link>
         </div>
       </div>
       <div className="bottom mt-7  flex justify-center items-center ">
@@ -45,7 +51,7 @@ const Hero = () => {
       </div>
       
     </div>
-    {/* <Feature/> */}
+  
     </>
   );
 };

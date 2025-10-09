@@ -1,4 +1,3 @@
-
 import { createBrowserRouter } from "react-router-dom";
 import Root from "../pages/Root/Root";
 import Home from "../pages/Home/Home";
@@ -7,6 +6,7 @@ import Installed from "../pages/Installed/Installed";
 import Error from "../pages/Error/Error";
 import AppDetail from "../components/AllApplication/AppDetail/AppDetail";
 import AppError from "../pages/AppError/AppError";
+
 
 export const router = createBrowserRouter([
   {
@@ -50,7 +50,6 @@ export const router = createBrowserRouter([
           if (!res.ok) throw new Error("Failed to load data");
           return res.json();
         },
-        
       },
     ],
   },
